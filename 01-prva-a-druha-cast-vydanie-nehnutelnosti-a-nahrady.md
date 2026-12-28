@@ -30,6 +30,11 @@ Odsek 1 vymenúva štyri skupiny majetku. Písmeno a) zahŕňa pôdu poľnohospo
 
 Odsek 2 vymedzuje osobnú pôsobnosť: zákon upravuje práva a povinnosti vlastníkov, pôvodných vlastníkov, užívateľov a nájomcov pôdy a pôsobnosť štátu pri úprave vlastníckych a užívacích práv k pozemkom. Odsek 3 zakladá subsidiaritu osobitných predpisov – ak zákon niečo neupravuje, použijú sa všeobecné predpisy (občianske právo, kataster, správne konanie). Zákon je teda lex specialis, ktorý má prednosť iba v rozsahu vlastnej úpravy. Pre vymedzenie predmetu reštitúcie je dôležité aj § 30, podľa ktorého sa za majetok podľa § 1 ods. 1 považuje aj majetok, ktorý sa na tieto účely užíval v čase odňatia vlastníckeho práva.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžrk/1/2020](https://obcan.justice.sk/content/public/item/7c56f3cf-c8c4-438b-a1f9-ec2c19cb545e) — 25. 3. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžrk-1-2020.md)
+  > „Kasačný súd nemôže tento záver akceptovať, lebo jedným zo základných cieľov zákona č. 229/1991 Zb. je v zmysle jeho preambule zmierniť následky niektorých majetkových krívd, ku ktorým došlo voči vlastníkom poľnohospodárskeho a lesného majetku v období rokov 1948 až 1989. Preto ide o majetok, ktorý tieto znaky vykazoval v uvedenom období.“
+
 #### Základné ustanovenia
 
 ### § 2
@@ -84,6 +89,11 @@ Odsek 3 nadväzuje na § 6 ods. 1 písm. j): pri zmluvách vyhlásených za nepl
 
 Príklad: Pôvodná vlastníčka zomrela bez závetu; prežil ju syn a dcéra, ktorá zomrela pred uplynutím lehoty podľa § 13 a zanechala dve deti. Oprávnený je syn v rozsahu polovice a vnuci, každý v rozsahu štvrtiny.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžrk/5/2019](https://obcan.justice.sk/content/public/item/d3bfbd77-dde7-4b5f-a9f9-baaf1e780d70) — 6. 10. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžrk-5-2019.md)
+  > „Domnelým vlastníkom podľa § 4 a § 4a zák. č. 229/1991 Zb. môže byť jedine ten, kto tvrdí že je oprávnenou osobou podľa § 4 ods. 1, ods. 2, pričom je potrebné zopakovať, že postavenie oprávnenej osoby nie je právom (majetkom alebo majetkovou hodnotou, ktorá vrátane dlhov prechádza na dediča), ktoré okamihom smrti oprávnenej osoby prechádza na právnych nástupcov dedením v zmysle zákonnej dedičskej postupnosti alebo závetu. Ust. § 4 ods. 2 zák. č. 229/1991 Zb., pre takýto prípad autonómne upravuje poradie a špecifický relatívne uzavretý okruh osôb, ktoré možno považovať za osoby oprávnené. V prípade smrti detí oprávnenej osoby podľa § 4 ods. 1 nastupujú na ich mieste podľa § 4 ods. 2 písm. c) zák. č. 229/1991 ich deti a ak niektoré z nich zomrelo, jeho deti. Naopak v prípade podľa § 4 ods. 2 písm. d) zák. č. 229/1991 Zb. … pre prípad smrti rodičov osoby oprávnenej podľa odseku 1 takéto nástupníctvo zákonom nie je stanovené.“
+
 ### § 4a
 
 **Znenie predpisu:**
@@ -137,6 +147,12 @@ Odsek 2 vysvetľuje pojem „držať“: pri štátnom majetku ide o právnickú
 Odsek 3 ukladá povinnej osobe dve povinnosti: nakladať s nehnuteľnosťou do jej vydania so starostlivosťou riadneho hospodára a odo dňa účinnosti zákona ju, jej súčasti ani príslušenstvo neprevádzať do vlastníctva iného. Následkom porušenia zákazu je neplatnosť právneho úkonu, ktorá chráni oprávnenú osobu pred zmarením nároku. Nárok na náhradu škody spôsobenej porušením týchto povinností zostáva podľa výslovného znenia nedotknutý ustanovením § 28, ktoré inak vylučuje vzájomné nároky medzi povinnou a oprávnenou osobou. Na povinnosť podľa odseku 3 odkazujú aj § 22 ods. 6 a § 33 ods. 3.
 
 Príklad: Štátny podnik, ktorý mal k reštitučnému pozemku právo hospodárenia, ho po účinnosti zákona predá tretej osobe. Kúpna zmluva je neplatná a oprávnená osoba môže pokračovať v uplatňovaní nároku na vydanie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2MCdo/3/2014](https://obcan.justice.sk/content/public/item/01dfe3a4-b8f1-4808-bf1d-f9b36e7fb8d7) — 31. 3. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2MCdo-3-2014.md)
+  > „Toto blokačné ustanovenia zákona č. 229/1991 Zb. bol žalovaný 3/ povinný rešpektovať už od účinnosti predmetného zákona až do uplatnenia si nárokov na vydanie nehnuteľností oprávnenými osobami, najdlhšie však do márneho uplynutia prekluzívnej lehoty na uplatnenie si nárokov na vydanie nehnuteľností, ktorá v súdenej veci uplynula 31. decembra 1993 (§ 42a ods. 1 zákona č. 330/1991 Zb.). Keďže bolo v konaní preukázané, že si žalobcovia ako osoby oprávnené svoje reštitučné nároky neuplatnili v zákonom stanovenej lehote, žalovanému 3/ ako osobe povinnej už nič nebránilo aby od 1. januára 1994 s predmetnými nehnuteľnosťami disponoval.“
+  *Poznámka:* Lehota 31. decembra 1993 sa v posudzovanej veci odvíjala od § 42a ods. 1 zákona č. 330/1991 Zb.; všeobecná lehota podľa § 13 ods. 1 uplynula 31. decembra 1992.
 
 ### § 6 — Vydanie nehnuteľnosti
 
@@ -232,6 +248,15 @@ Odsek 3 obmedzuje rozsah vydania na 150 ha poľnohospodárskej pôdy alebo 250 h
 
 Odseky 4 a 5 zakladajú vyrovnávacie povinnosti oprávnenej osoby: zaplatiť nedoplatok prídelovej ceny, vrátiť kúpnu cenu alebo náhradu vyplatenú pri prevode a uhradiť sumu, ktorou štát vyporiadal zabezpečené pohľadávky peňažných ústavov. Lehotu určuje okresný úrad a jeho rozhodnutie sa podľa odseku 8 zasiela Ministerstvu financií na vymáhanie. Odsek 6 určuje, že ak nehnuteľnosť prešla na obec, nárok smeruje proti obci. Odsek 7 priznáva inej osobe než štátu, ktorá nehnuteľnosť vydala, nárok na vrátenie zaplatenej kúpnej ceny, uplatňovaný na príslušnom orgáne štátnej správy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžrk/4/2021](https://obcan.justice.sk/content/public/item/731d06a6-66de-40ac-bcb9-487e5c2de22f) — 29. 11. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžrk-4-2021.md)
+  > „Kasačný súd na základe vyššie uvedeného dospel k záveru, že zohľadňovanie podmienky maximálnej možnej výmery vydávaných pozemkov danej § 6 ods. 3 zákona č. 229/1991 Zb. s odkazom na znenie § 33 ods. 2 daného zákona aj u takého žiadateľa, ktorý si uplatnil reštitučný nárok v čase, keď zákon podmienku maximálnej možnej výmery vydávaných pozemkov neobsahoval, pričom reštitučné orgány rozhodovali o reštitučnom nároku až následne v čase, keď boli viazané zákonom ustanovenou podmienkou maximálnej možnej výmery vydávaných pozemkov, nie je v rozpore s čl. 1 Dodatkového protokolu k Dohovoru.“
+  >
+  > „Opačný názor by mal vo svojej podstate povahu uprednostnenia súkromného záujmu reštituenta pred verejným záujmom zákonodarcu legislatívne stanoviť rozsah a podmienky odškodnenia za nespravodlivosti z obdobia totality.“
+- *NSS SR* [5Sžrk/2/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 13. 12. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžrk-2-2021.md)
+  > „Inými slovami, kým reštitučný dôvod podľa § 6 ods. 1 písm. n/ zákona č. 229/1991 Zb. (na základe ktorého si oprávnené osoby mohli uplatniť reštitučný nárok na vydanie nehnuteľností nachádzajúcich sa vo vojenských obvodoch) neumožňoval vylúčenie obmedzenia vydania pozemkov, čo malo za následok, že pozemky nachádzajúce sa vo vojenských obvodoch nemohli byť na základe uplatnených reštitučných nárokov oprávneným osobám vydané (mohli im byť prevedené iné primerané pozemky, prípadne poskytnutá peňažná náhrada), v prípade Vojenského obvodu Javorina tento verejný záujem na ponechaní vlastníctva štátu odpadol.“
+
 ### § 7
 
 **Znenie predpisu:**
@@ -289,6 +314,12 @@ Odsek 4 umožňuje okresnému úradu, ak je to nevyhnutne potrebné, zriadiť al
 Odseky 5 a 6 sa týkajú nehnuteľností vo vojenskom obvode Javorina [§ 6 ods. 1 písm. v)]. V prospech povinnej osoby mal vznikať zákonné vecné bremeno na zachovanie určenia na obranu štátu, zapisované do katastra na základe rozhodnutia podľa odseku 2. Prechodné ustanovenie § 34c ods. 2 však ustanovuje, že takto zriadené vecné bremeno zaniká, takže odsek 5 má dnes prevažne historický význam. Na konanie je miestne príslušný Okresný úrad Kežmarok.
 
 Príklad: Oprávnená osoba vyzve štátny podnik na vydanie pozemku. Podnik do 60 dní dohodu neuzavrie; okresný úrad preto rozhodne o vlastníctve oprávnenej osoby a v rozhodnutí zriadi vecné bremeno prechodu v prospech susedného pozemku, ktorý by inak nemal prístup.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/111/2024](https://obcan.justice.sk/content/public/item/d824395e-edb3-47ba-ba69-5e69b6270360) — 25. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-111-2024.md)
+  > „V zmysle § 132 ods. 1 Obč. zákonníka možno vlastníctvo nadobudnúť aj rozhodnutím štátneho orgánu. Nadobudnutie vlastníctva právoplatným rozhodnutím štátneho orgánu patrí medzi tzv. originárne spôsoby nadobudnutia vlastníctva. Tak tomu je i v prípadoch nadobudnutia vlastníctva oprávnenými osobami podľa reštitučných zákonov, teda aj v prípade rozhodnutia pozemkového úradu o určení vlastníctva podľa ustanovenia § 9 ods. 4 zákona č. 229/1991 Zb., ktoré má konštitutívny charakter. Takéto právoplatné rozhodnutie štátneho orgánu, ktoré konštituuje vlastníctvo, má nutne ako každý originárny spôsob nadobudnutia vlastníctva za následok absolútny zánik vlastníctva predchádzajúceho vlastníka a vylučuje ho, pokiaľ však takéto rozhodnutie štátneho orgánu nebolo zákonným spôsobom zrušené.“
+  *Poznámka:* Rozhodnutie odkazuje na § 9 ods. 4 v staršom znení (rozhodnutie pozemkového úradu); v aktuálnom znení ide o rozhodnutie okresného úradu podľa § 9 ods. 3.
 
 ### § 11
 
@@ -426,6 +457,15 @@ Odseky 8 a 9 upravujú procesnú stránku: fond prerokuje ponuku podľa § 11a a
 
 Príklad: Na pôvodnom pozemku stojí športový areál. Fond ponúkne náhradný pozemok v susednej obci; oprávnená osoba ho trikrát odmietne, a preto jej patrí náhrada v peniazoch.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/35/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-35-2025.md)
+  > „Účelom reštitučných predpisov je skutočne vrátiť pôvodným vlastníkom poľnohospodárske pozemky (a čiastočne aj iné majetky), ktoré im boli odňaté v dobe neslobody. Jeho cieľom však nebolo založiť nové vlastnícke spory, ani vrátiť pôvodným vlastníkom holé (teda nevyužiteľné) vlastníctvo“
+  >
+  > „Preto aj § 11 ods. 1 písm. d) cit. zák. predpokladá, že zastavaný pozemok možno vydať, len ak stavba nebráni jeho poľnohospodárskemu využitiu.“
+- *NS SR* [4Sžnz/2/2015](https://obcan.justice.sk/content/public/item/7771bbb5-f49b-408a-bf14-5ca0e7ff840c) — 4. 11. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Sžnz-2-2015.md)
+  > „Z ponuky odporcu musí byť zrejmá výmera pozemkov, kvalita pozemkov, účel a využiteľnosť pozemkov, cena pozemkov tak, aby bolo možné jednoznačne a určito posúdiť, či je výmera a kvalita ponúknutých pozemkov primeraná výmere a kvalite pôvodných pozemkov navrhovateľa.“
+
 ### § 11a
 
 **Znenie predpisu:**
@@ -539,6 +579,11 @@ Odsek 2 chráni oprávnené osoby, ktorých nároky boli uplatnené včas, ale n
 Odsek 3 ustanovuje osobitnú lehotu do 31. decembra 2004 pre nehnuteľnosti vo vojenskom obvode Javorina [§ 6 ods. 1 písm. v)], ktorých reštitúcia bola zavedená neskôr; aj táto lehota je prekluzívna.
 
 Na lehoty podľa § 13 nadväzujú ďalšie ustanovenia: § 4 ods. 2 viaže okruh dedičov na smrť pred uplynutím tejto lehoty, § 16 ods. 3 určuje rovnakú lehotu na výzvu na náhradu a § 20 ods. 5 na uplatnenie náhrady za živý a mŕtvy inventár. Osobitné lehoty obsahuje aj § 33 ods. 1 a 3.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/50/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-50-2022.md)
+  > „Kasačný súd konštatuje, že ust. § 13 ods. 1 zákon č. 229/1991 Zb. upravilo časový rámec na uplatnenie práva oprávnenej osoby na vydanie nehnuteľnosti a to do 31. decembra 1992. Zákon pritom vôbec nestanovuje, že pri uplatnení práva musí oprávnená osoba aj špecifikovať predmet uplatneného nároku, resp. predložiť všetky relevantné dokumenty vzťahujúce sa na reštitučný nárok a rovnako nie je možné vyvodiť zánik nároku v prípade, ak do skončenia zákonom stanovenej lehoty si oprávnená osoba tento neuplatnila vo vzťahu ku konkrétne špecifikovanej nehnuteľnosti. Uvedený výklad dáva kasačný súd aj do súvislosti so stavom evidencie nehnuteľností pri zmene spoločensko-ekonomických pomerov po roku 1989, ako aj možností a schopnosti oprávnených osôb disponovať, resp. získať relevantnú dokumentáciu k reštitučnému titulu.“
 
 #### Náhrady
 

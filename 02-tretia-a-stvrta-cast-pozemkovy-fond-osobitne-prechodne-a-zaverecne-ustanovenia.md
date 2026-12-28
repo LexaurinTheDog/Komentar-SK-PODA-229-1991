@@ -138,6 +138,13 @@ Ustanovenie dopĺňa aj § 33 ods. 3 druhú vetu, podľa ktorej je pri nárokoch
 
 Príklad: Pôvodný vlastník zanechal troch synov. Nárok uplatnili v lehote len dvaja; okresný úrad im vydá celý pozemok, každému v rozsahu polovice.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžr/34/2016](https://obcan.justice.sk/content/public/item/30affbe8-2dbc-49ab-a22c-08b540fb43a0) — 25. 5. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžr-34-2016.md)
+  > „Najvyšší súd Slovenskej republiky sa nestotožnil s názorom krajského súdu, že pre vec je podstatnou skutočnosť, že účastníci konania podľa zákona č. 229/1991 Zb. a podľa zákona č. 503/2003 Z.z. neboli totožní. Práve naopak, podstatnou bola totožnosť predmetu konania. Aj vzhľadom na ustanovenie § 21 zákona č. 229/1991 Zb., podľa ktorého ak oprávnených osôb je viac a nárok na vydanie veci uplatnia len niektoré z nich, vydá sa im vec celá.“
+  >
+  > „Navrhovateľ preto v konaní podľa zákona č. 503/2003 Z.z. už nebol legitimovaný na získanie vlastníckeho práva k nehnuteľnostiam, o ktorých už bolo právoplatne rozhodnuté podľa zákona č. 229/1991 Zb. ani na získanie náhrady za takéto nehnuteľnosti.“
+
 ### § 21a
 
 **Znenie predpisu:**
@@ -265,6 +272,11 @@ Odseky 7 a 8 ustanovujú náležitosti výpovede pri spoluvlastníctve: spoluvla
 Odsek 11 zakladá nájom aj k ostatným nehnuteľnostiam (budovy, stavby), ktorý možno kedykoľvek vypovedať s trojmesačnou lehotou. Odsek 12 vzťahuje na uplatňovanie týchto práv povinnosť súčinnosti podľa § 4a ods. 1.
 
 Príklad: Spoluvlastník lesného pozemku s podielom 1/3 chce vypovedať nájom štátnemu správcovi lesa. K výpovedi musí priložiť písomný súhlas ďalších spoluvlastníkov, ktorí s ním spolu vlastnia viac ako polovicu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/128/2022](https://obcan.justice.sk/content/public/item/826c18cd-4d6a-4c87-905e-5f26baed5f5e) — 14. 6. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-128-2022.md)
+  > „Keďže právo hospodárenia štátneho podniku zaniklo v zmysle § 22 ods. 1 písm. f) zákona č. 229/1991 Zb. s účinnosťou od 24. júna 1991 a podľa § 17 cit. zákona prešlo správcovstvo k tomuto nehnuteľnému majetku štátu na Slovenský pozemkový fond, sporné nehnuteľnosti nikdy neboli majetkom podliehajúcim privatizácii štátneho podniku podľa zákona č. 92/1991 Zb.“
 
 ### § 22a
 
@@ -528,6 +540,11 @@ Ustanovenie § 29 zakladá blokačné pravidlo pre majetok, ktorého pôvodným 
 
 Druhá veta pripúšťa výnimky: vo výnimočných prípadoch možno majetok previesť na iné právnické alebo fyzické osoby, ale len so súhlasom pôvodného vlastníka a Ministerstva financií Slovenskej republiky. Oba súhlasy sú kumulatívne. Pri posudzovaní pozemkov pri vydávaní náhradných pozemkov podľa § 11 treba preto preveriť, či pôvodným vlastníkom nebola cirkevná právnická osoba.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/49/2017](https://www.nsud.sk/data/att/ec8/686006.ac5e01.pdf) — 7. 11. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-49-2017.md)
+  > „Vo vzťahu k obciam sa tak jedná o výhradu, ktorá podľa svojho zmyslu má zabrániť kolíziám práv a nárokov obcí (ako eventuálnych nových nadobúdateľov) a oprávnených osôb (budúcich reštituentov). Je nepochybné, že v súvislosti s reštitučnými spormi obec nemôže svoje vlastnícke právo odvodzovať podľa zákona č. 138/1991 Zb. tam, kde predmetné nehnuteľnosti nepredstavujú tzv. historické vlastníctvo obce.“
+
 ### § 30
 
 **Znenie predpisu:**
@@ -535,6 +552,11 @@ Druhá veta pripúšťa výnimky: vo výnimočných prípadoch možno majetok pr
 > Pre postup podľa druhej časti tohto zákona sa za majetok uvedený v § 1 ods. 1 považuje aj majetok, ktorý sa v čase odňatia vlastníckeho práva na tieto účely užíval.
 
 Ustanovenie § 30 rozširuje predmet reštitúcie podľa druhej časti zákona. Za majetok podľa § 1 ods. 1 sa na účely reštitúcie považuje aj majetok, ktorý sa v čase odňatia vlastníckeho práva na poľnohospodárske alebo lesné účely užíval, hoci dnes do poľnohospodárskeho alebo lesného pôdneho fondu nepatrí, prípadne je inak využívaný. Rozhodujúci je teda stav v čase odňatia, nie súčasný stav pozemku. Prakticky to znamená, že oprávnená osoba môže uplatniť nárok aj k pozemku, ktorý bol medzičasom zastavaný alebo preradený, pričom vydanie bude spravidla brániť prekážka podľa § 11 ods. 1 a nastúpi náhrada.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžrk/1/2020](https://obcan.justice.sk/content/public/item/7c56f3cf-c8c4-438b-a1f9-ec2c19cb545e) — 25. 3. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžrk-1-2020.md)
+  > „Preto ide o majetok, ktorý tieto znaky vykazoval v uvedenom období. Zo znenia § 30 zák. č. 229/1991 Zb. však vyplýva, že toto ustanovenie rozširuje (viď formulácia „sa považuje") poľnohospodársky a lesný majetok uvedený v § 1 zák. č. 229/1991 Zb. aj o majetok, ktorý sa v čase odňatia vlastníckeho práva na tieto účely užíval.“
 
 ### § 31
 
@@ -579,6 +601,11 @@ Odsek 3 upravuje nárok na vydanie spoločne užívaných singulárnych lesov a 
 Odsek 4 ukladá účastníkom konania podľa zákona uvádzať meno, priezvisko, rodné priezvisko, trvalý pobyt, rodné číslo a dátum narodenia; tieto údaje sú potrebné na jednoznačnú identifikáciu pre kataster a pre doručovanie podľa § 11b.
 
 Odsek 5 je dodnes aplikovateľný: ak rozhodnutie priznávajúce právo na náhradu nadobudlo právoplatnosť pred 1. januárom 2008, lehota na výzvu na náhradu sa skončila 1. januára 2009, nie však skôr ako tri roky od právoplatnosti. Ide o osobitné pravidlo k § 16 ods. 3.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžrk/4/2021](https://obcan.justice.sk/content/public/item/731d06a6-66de-40ac-bcb9-487e5c2de22f) — 29. 11. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžrk-4-2021.md)
+  > „Táto právna úprava je jednoznačná a jasná a neposkytovala reštitučným orgánom možnosť takého výkladu, akého sa domáhala sťažovateľka, bez toho, aby nebolo možné takýto postup označiť ako contra legem. Ak teda žalovaný riadiac sa platnou a účinnou právnou úpravou musel pri svojom rozhodovaní zohľadniť maximálnu možnú výmeru vydávaných pozemkov a to aj v rámci reštitučného konania, ktoré začalo pred jej zavedením, nemohli ani správne súdy pri preskúmavaní zákonnosti rozhodnutia žalovaného takýto zákonný limit ignorovať.“
 
 ### § 34 — Zrušovacie ustanovenie
 
