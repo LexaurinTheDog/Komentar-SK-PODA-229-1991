@@ -140,7 +140,7 @@ Príklad: Pôvodný vlastník zanechal troch synov. Nárok uplatnili v lehote le
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [8Sžr/34/2016](https://obcan.justice.sk/content/public/item/30affbe8-2dbc-49ab-a22c-08b540fb43a0) — 25. 5. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžr-34-2016.md)
+- *NS SR* [8Sžr/34/2016](https://obcan.justice.sk/content/public/item/30affbe8-2dbc-49ab-a22c-08b540fb43a0) — 25. 5. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Sžr-34-2016.md)
   > „Najvyšší súd Slovenskej republiky sa nestotožnil s názorom krajského súdu, že pre vec je podstatnou skutočnosť, že účastníci konania podľa zákona č. 229/1991 Zb. a podľa zákona č. 503/2003 Z.z. neboli totožní. Práve naopak, podstatnou bola totožnosť predmetu konania. Aj vzhľadom na ustanovenie § 21 zákona č. 229/1991 Zb., podľa ktorého ak oprávnených osôb je viac a nárok na vydanie veci uplatnia len niektoré z nich, vydá sa im vec celá.“
   >
   > „Navrhovateľ preto v konaní podľa zákona č. 503/2003 Z.z. už nebol legitimovaný na získanie vlastníckeho práva k nehnuteľnostiam, o ktorých už bolo právoplatne rozhodnuté podľa zákona č. 229/1991 Zb. ani na získanie náhrady za takéto nehnuteľnosti.“
